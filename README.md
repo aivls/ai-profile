@@ -32,8 +32,8 @@
 
 ## 填写进度
 
-- [ ] `profile.md`
-- [ ] `preferences.md` 中个性化部分
+- [x] `profile.md`（称呼、城市/时区、职业、长期目标已填；已知约束暂缺）
+- [x] `preferences.md` 中已确认的个性化部分（输出格式、明确禁忌仍待填写）
 - [x] `projects.md`
 - [x] 决定仓库可见性：公开
 - [x] 推送到 GitHub（https://github.com/aivls/ai-profile）
