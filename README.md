@@ -2,7 +2,9 @@
 
 一份跨 AI 工具、跨设备通用的个人档案模板。目标是让任何接入 GitHub 的 Agent 在工作前读取它，就能按本人的背景和习惯做事；所有改动都有版本记录，可一键回退。
 
-> 当前状态：框架已建立，个人内容待填写。标记 `【待填写】` 的字段需由本人确认后补全。
+> 当前状态：已推送到 GitHub（公开），个人内容待补充。标记 `【待填写】` 的字段需由本人确认后补全。
+>
+> 仓库地址：https://github.com/aivls/ai-profile
 
 ## 文件结构
 
@@ -32,6 +34,6 @@
 
 - [ ] `profile.md`
 - [ ] `preferences.md` 中个性化部分
-- [ ] `projects.md`
+- [x] `projects.md`
 - [x] 决定仓库可见性：公开
-- [ ] 推送到 GitHub
+- [x] 推送到 GitHub（https://github.com/aivls/ai-profile）
